@@ -1,0 +1,50 @@
+.canvas {
+    border: 2px solid #6c5b7f; /* Watercolor-inspired border */
+    background-color: rgba(255, 255, 255, 0.7); /* Semi-transparent background */
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+body {
+    background: linear-gradient(135deg, #ffafbd, #ffc3a0); /* Artistic colors */
+    font-family: 'Courier New', Courier, monospace;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+a.button {
+    background-color: #ff6f61; /* Soft coral color */
+    border: none;
+    color: white;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 25px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s;
+}
+
+a.button:hover {
+    background-color: #e86a64; /* Darker coral on hover */
+}
+
+h1 {
+    font-size: 2.5em;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.footer {
+    text-align: center;
+    font-size: 0.8em;
+    color: #777;
+    padding: 10px;
+    background-color: rgba(255, 255, 255, 0.9);
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+}
